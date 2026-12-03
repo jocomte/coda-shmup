@@ -1,0 +1,50 @@
+{
+  "spawnIntervalMs": 1500,
+  "maxActiveEnemies": 5,
+  "enemies": {
+    "ufo": {
+      "texture": "ufoRed",
+      "tint": null,
+      "scale": 1,
+      "health": 1,
+      "movementSpeed": 0.2,
+      "sinusoidAmplitude": 0,
+      "sinusoidFrequency": 0,
+      "spawnWeight": 60,
+      "shootDelayMin": 2000,
+      "shootDelayMax": 3000,
+      "usesShootAnim": true,
+      "bulletCount": 1,
+      "spreadAngleDeg": 0,
+      "bullet": {
+        "width": 12,
+        "height": 12,
+        "color": "0xf25f5c",
+        "speed": 512,
+        "damage": 1
+      }
+    },
+    "sineSpread": {
+      "texture": "ufoRed",
+      "tint": "0x22d3ee",
+      "scale": 1.15,
+      "health": 2,
+      "movementSpeed": 0.16,
+      "sinusoidAmplitude": 0.24,
+      "sinusoidFrequency": 0.004,
+      "spawnWeight": 40,
+      "shootDelayMin": 2200,
+      "shootDelayMax": 3000,
+      "usesShootAnim": false,
+      "bulletCount": 3,
+      "spreadAngleDeg": 30,
+      "bullet": {
+        "width": 12,
+        "height": 12,
+        "color": "0x38bdf8",
+        "speed": 460,
+        "damage": 1
+      }
+    }
+  }
+}
