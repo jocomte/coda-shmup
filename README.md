@@ -25,6 +25,11 @@ Le serveur de dev (`npm run dev-nolog`) peut rester lancé pendant `git go` : il
 - [EVALUATION.md](EVALUATION.md) : sujet de l'évaluation notée (nouvel ennemi sinusoïdal + spread shot + config JSON, branche `eval` + PR)
 - [slides/slides-export.pdf](slides/slides-export.pdf) : slides du cours en 3 parties, en PDF
 
+## Équipe (Évaluation)
+- Colas Johan
+- Ilija Zivkovic
+- Nader Ayoub
+
 ## Credits
 - [Phaser](https://phaser.io/) for the game engine
 - [Kenney](https://kenney.nl/) for the assets (CC0 license, see https://kenney.nl/support)
